@@ -59,6 +59,7 @@ namespace Đề_tài.Areas.Admin.Controllers
         // POST: Admin/Customers/Edit/5
         // To protect from overposting attacks, enable the specific properties you want to bind to, for 
         // more details see https://go.microsoft.com/fwlink/?LinkId=317598.
+        // POST: Admin/Customers/Edit/5
         [HttpPost]
         [ValidateAntiForgeryToken]
         public ActionResult Edit(Customer model, string Password)
