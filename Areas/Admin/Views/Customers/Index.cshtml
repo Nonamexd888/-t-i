@@ -258,7 +258,7 @@
                             <th>Số điện thoại</th>
                             <th>Email</th>
                             <th>Địa chỉ</th>
-                            <th>Mật khẩu</th>
+                            @*<th>Mật khẩu</th>*@
                             <th></th>
                         </tr>
                     </thead>
@@ -284,7 +284,7 @@
                                 <td data-col="phone">@item.CustomerPhone</td>
                                 <td data-col="email">@item.CustomerEmail</td>
                                 <td data-col="address">@item.CustomerAddress</td>
-                                <td>
+                                @*<td>
                                     @if (pw != "")
                                     {
                                         <span>@pw</span>
@@ -293,7 +293,7 @@
                                     {
                                         <span>—</span>
                                     }
-                                </td>
+                                </td>*@
                                 <td class="col-actions">
                                     <div class="action-buttons">
                                         @Html.ActionLink("Sửa", "Edit", new { id = item.CustomerID }, new { @class = "btn btn-primary btn-sm" })

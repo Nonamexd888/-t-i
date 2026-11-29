@@ -39,7 +39,7 @@ namespace Đề_tài.Areas.Admin.Controllers
             orders = orders.OrderByDescending(o => o.OrderID);
 
             int pageSize = 10;
-            int pageNumber = (page ?? 1);
+            int pageNumber = page ?? 1;
             model.Orders = orders.ToPagedList(pageNumber, pageSize);
 
             return View(model);
